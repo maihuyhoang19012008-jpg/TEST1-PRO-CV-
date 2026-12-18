@@ -162,6 +162,15 @@ a:focus {
     margin-bottom: 7px;
 }
 
+.content-list .skill {
+    margin: 0 0 8px;
+    padding: 8px 12px;
+    color: #fff;
+    background: var(--accent);
+    border-radius: 6px;
+    list-style-position: inside;
+}
+
 .timeline {
     list-style: none;
     padding-left: 0;
