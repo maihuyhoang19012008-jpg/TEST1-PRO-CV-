@@ -4,94 +4,81 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Thiết kế profile CV</title>
-    <link rel="stylesheet" href="style.css">
-    <style>
-        body {
-            color: #000;
-            max-width: 900px;
-            margin: 30px auto;
-            padding: 0 20px;
-            font-family: Arial, sans-serif;
-        }
-
-        a,
-        h1,
-        h2,
-        p,
-        li {
-            color: #000;
-        }
-
-        .profile-image {
-            display: block;
-            width: 150px;
-            height: 150px;
-            object-fit: cover;
-            border-radius: 8px;
-        }
-        h2{
-            color: #982e2e;
-            background-color: #f2f2f2;
-            front-size: 18px;  
-                    
-        }
-        nhom2{
-            color: #432e98;
-            background-color: #f2f2f2;
-            front-size: 18px;  
-        }
-    </style>
-</head style >
+    <link rel="stylesheet" href="./STYLE/Style.css">
+</head>
 <body>
-    <header>
-        <h1 id="name"> Mai Huy Hoàng</h1>
-        <p>Chuyên viên IT</p>
-        <img
-            class="profile-image"
-            src="./742215027_122237914688101406_6162834138337770359_n.jpg"
-            alt="Ảnh cá nhân"
-        >
-    </header>
+    <main class="profile-card">
+        <header class="profile-header">
+            <div class="profile-info">
+                <p class="eyebrow">HỒ SƠ CÁ NHÂN</p>
+                <h1 id="name">Mai Huy Hoàng</h1>
+                <p class="job-title">Chuyên viên IT</p>
+            </div>
+            <img
+                class="profile-image"
+                src="./742215027_122237914688101406_6162834138337770359_n.jpg"
+                alt="Ảnh cá nhân của Mai Huy Hoàng"
+            >
+        </header>
 
-    <section id="contact">
-        <h2>Thông tin liên hệ</h2>
-        <ul>
-            <li>Email: <a href="mailto:maihuyhoang@gmail19012008.com">maihuyhoang@gmail19012008.com</a></li>
-        </ul>
-    </section>
+        <div class="profile-layout">
+            <aside class="profile-sidebar">
+                <section id="contact">
+                    <h2>Thông tin liên hệ</h2>
+                    <ul class="contact-list">
+                        <li><span>Email</span><span class="not-provided">maihuyhoang19012008@gmail.com</span></li>
+                    </ul>
+                </section>
 
-    <section>
-        <p>Giới thiệu bản thân</p>
+                <section>
+                    <h2>Kỹ năng</h2>
+                    <ul class="content-list">
+                        <li class="skill">Khả năng giao tiếp tốt</li>
+                        <li class="skill">Biết lập trình Python</li>
+                        <li class="skill">Hiểu biết về mạng máy tính</li>
+                    </ul>
+                </section>
+            </aside>
 
-        <h2  clas ="nhom2">Kỹ năng và học vấn bản thân</h2>
-        <ul>
-            <li class="skill">Khả năng giao tiếp tốt</li>
-            <li class="skill">Biết lập trình Python</li>
-            <li class="skill">Hiểu biết về mạng máy tính</li>
-        </ul>
-        <h2>Kinh nghiệm làm việc</h2>
-        <ul>
-            <li>Thực tập tại công ty ABC (2022)</li>
-            <li>Tham gia dự án GrenGardder (2023)</li>
-        </ul>
-        <h2 class ="nhom2">Điểm mạnh và điểm yếu</h2>
-        <ul>
-            <li>Điểm mạnh:
-                <ul>
-           <li>Tư duy phản biện</li>
-                    <li>Làm việc nhóm hiệu quả</li>
-                </ul>
-            </li>
-            <li>Điểm yếu: 
-                <ul>
-                    <li>Thiếu kinh nghiệm trong môi trường làm việc chuyên nghiệp</li>
-                </ul>
-            </li>
-        </ul>
-        <h2 class ="nhom2">Mục tiêu nghề nghiệp</h2>
-        <p>Trở thành một chuyên viên IT xuất sắc, đóng góp vào sự phát triển của công ty và nâng cao kỹ năng cá nhân.</p>           
-    </section>
-    
-        
+            <div class="profile-content">
+                <section>
+                    <h2>Giới thiệu bản thân</h2>
+                    <p>Tôi là sinh viên Công nghệ thông tin, có kiến thức nền tảng về Python và mạng máy tính. Tôi mong muốn tích lũy kinh nghiệm thực tế và phát triển trong môi trường làm việc chuyên nghiệp.</p>
+                </section>
+
+                <section>
+                    <h2>Kinh nghiệm làm việc</h2>
+                    <ul class="timeline">
+                        <li><strong>Thực tập tại Công ty ABC</strong><span>2022</span></li>
+                        <li><strong>Tham gia dự án GreenGardder</strong><span>2023</span></li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2>Điểm mạnh và điểm yếu</h2>
+                    <div class="strength-grid">
+                        <div>
+                            <h3>Điểm mạnh</h3>
+                            <ul class="content-list">
+                                <li>Tư duy phản biện</li>
+                                <li>Làm việc nhóm hiệu quả</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3>Điểm yếu</h3>
+                            <ul class="content-list">
+                                <li>Cần thêm kinh nghiệm trong môi trường làm việc chuyên nghiệp</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <section>
+                    <h2>Mục tiêu nghề nghiệp</h2>
+                    <p>Trở thành chuyên viên IT có năng lực, góp phần phát triển công ty và không ngừng nâng cao kỹ năng chuyên môn.</p>
+                </section>
+            </div>
+        </div>
+    </main>
 </body>
 </html>
